@@ -56,6 +56,13 @@
 ||haokan.com^
 ||v.baidu.com^
 ||video.baidu.com^
+||mbd.baidu.com^
+||vd1.bdstatic.com^
+||vd2.bdstatic.com^
+||vd3.bdstatic.com^
+||vd4.bdstatic.com^
+||vdse.bdstatic.com^
+||vse.bdstatic.com^
 ||v.ifeng.com^
 ||v.163.com^
 ||video.sina.com.cn^
@@ -106,9 +113,12 @@
 ||findermp.video.qq.com^$important
 ||mpvideo.qpic.cn^$important
 
-! 其他短视频 / 社交视频
+! 其他短视频 / 社交视频 / 浏览器资讯流视频
 ||meipai.com^
 ||miaopai.com^
+||yidianzixun.com^
+||msn.cn^
+||msn.com^
 
 ! ========== 直播平台 ==========
 ||douyu.com^
@@ -165,7 +175,3 @@
 ||duitang.com^
 ||image.baidu.com^
 ||itch.io^
-
-||yidianzixun.com^
-||msn.cn^
-||msn.com^
