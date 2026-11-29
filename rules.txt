@@ -1,0 +1,167 @@
+! Title: 国内视频 / 直播 / 小游戏屏蔽规则
+! Description: AdGuard Home 订阅过滤规则，用于拦截常见国内视频、短视频、直播与小游戏网站
+! Expires: 1 hours
+! 语法说明：||域名^ 表示屏蔽该域名及全部子域名
+
+! ========== 视频 / 短视频 ==========
+! B站
+||bilibili.com^
+||bilivideo.com^
+||bilivideo.cn^
+||biliapi.com^
+||biliapi.net^
+||acgvideo.com^
+||hdslb.com^
+||b23.tv^
+
+! 爱奇艺 / 腾讯视频 / 优酷 / 芒果 / 搜狐等长视频
+||iqiyi.com^
+||qiyi.com^
+||iqiyipic.com^
+||71.am^
+||v.qq.com^
+||video.qq.com^$important
+||film.qq.com^
+||weishi.qq.com^
+||wetv.vip^
+||youku.com^
+||ykimg.com^
+||soku.com^
+||tudou.com^
+||mgtv.com^
+||hunantv.com^
+||imgo.tv^
+||acfun.cn^
+||tv.sohu.com^
+||film.sohu.com^
+||pptv.com^
+||le.com^
+||miguvideo.com^
+||yangshipin.cn^
+||tv.cctv.com^
+||v.cctv.com^
+||1905.com^
+||360kan.com^
+||fun.tv^
+||56.com^
+||ku6.com^
+||baomihua.com^
+||pearvideo.com^
+||xinpianchang.com^
+||eyepetizer.net^
+||huanxi.com^
+||vcinema.cn^
+||vcinema.com.cn^
+||haokan.baidu.com^
+||haokan.com^
+||v.baidu.com^
+||video.baidu.com^
+||v.ifeng.com^
+||v.163.com^
+||video.sina.com.cn^
+
+! 字节系（抖音 / 西瓜 / 今日头条 / 火山 / 皮皮虾）
+||douyin.com^$important
+||iesdouyin.com^$important
+||douyincdn.com^$important
+||douyinvod.com^$important
+||douyinpic.com^$important
+||douyinstatic.com^$important
+||open-douyin.com^$important
+||douyinliving.com^$important
+||ixigua.com^$important
+||ixiguavideo.com^$important
+||toutiao.com^$important
+||huoshan.com^$important
+||huoshanzhibo.com^$important
+||pipix.com^$important
+||snssdk.com^$important
+||amemv.com^$important
+||bytetos.com^$important
+||zijieapi.com^$important
+||bytedance.com^$important
+||bytegecko.com^$important
+||byteimg.com^$important
+||bytemastatic.com^$important
+
+! 快手系
+||kuaishou.com^
+||kuaishouapp.com^
+||kuaishouzt.com^
+||kwaicdn.com^
+||kwimgs.com^
+||yximgs.com^
+||gifshow.com^
+||inkwai.com^
+||yyzqta.com^
+||ksapisrv.com^
+||wsukwai.com^
+||chenzhongtech.com^
+
+! 微信视频号
+||szextshort.weixin.qq.com^$important
+||szminorshort.weixin.qq.com^$important
+||szshort.weixin.qq.com^$important
+||finder.video.qq.com^$important
+||findermp.video.qq.com^$important
+||mpvideo.qpic.cn^$important
+
+! 其他短视频 / 社交视频
+||meipai.com^
+||miaopai.com^
+
+! ========== 直播平台 ==========
+||douyu.com^
+||douyucdn.cn^
+||douyutv.com^
+||huya.com^
+||yy.com^
+||cc.163.com^
+||inke.cn^
+||huajiao.com^
+||6.cn^
+||fanxing.kugou.com^
+
+! 可选（会连图文一起断）
+||xiaohongshu.com^
+||weibo.com^
+||weibo.cn^
+
+! ========== 小游戏 / 网页游戏 ==========
+! 独立站：根域名全封
+||4399.com^
+||4399.cn^
+||7k7k.com^
+||3366.com^
+||2144.cn^
+||17yy.com^
+||5068.com^
+||265g.com^
+||kuaiwan.com^
+||duowan.com^
+||swjoy.com^
+
+! 大厂门户下的子域名：只封子域名，不影响正常搜索/聊天
+||qqgame.qq.com^
+||game.qq.com^
+||egame.qq.com^
+||minigame.qq.com^
+||game.baidu.com^
+||youxi.baidu.com^
+||xyx.360.cn^
+||wan.360.cn^
+||youxi.360.cn^
+||game.2345.com^
+||xiaoyouxi.2345.com^
+
+! 国外小游戏站
+||poki.com^
+||crazygames.com^
+||y8.com^
+||miniclip.com^
+
+! ========== 图片站 / 图片搜索 ==========
+||huaban.com^
+||duitang.com^
+||image.baidu.com^
+||itch.io^
