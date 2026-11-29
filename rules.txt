@@ -165,3 +165,7 @@
 ||duitang.com^
 ||image.baidu.com^
 ||itch.io^
+
+||yidianzixun.com^
+||msn.cn^
+||msn.com^
