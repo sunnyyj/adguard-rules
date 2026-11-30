@@ -56,6 +56,7 @@
 ||haokan.com^
 ||v.baidu.com^
 ||video.baidu.com^
+||quanmin.baidu.com^
 ||mbd.baidu.com^
 ||vd1.bdstatic.com^
 ||vd2.bdstatic.com^
@@ -63,6 +64,8 @@
 ||vd4.bdstatic.com^
 ||vdse.bdstatic.com^
 ||vse.bdstatic.com^
+||cztv.com^
+||cztvcloud.com^
 ||v.ifeng.com^
 ||v.163.com^
 ||video.sina.com.cn^
@@ -117,6 +120,7 @@
 ||meipai.com^
 ||miaopai.com^
 ||yidianzixun.com^
+||go2yd.com^
 ||msn.cn^
 ||msn.com^
 
@@ -175,3 +179,7 @@
 ||duitang.com^
 ||image.baidu.com^
 ||itch.io^
+
+! ========== 高风险软件下载站（防捆绑木马） ==========
+||pcsoft.com.cn^
+||downza.com^
