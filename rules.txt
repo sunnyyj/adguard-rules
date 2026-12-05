@@ -108,6 +108,16 @@
 @@||tnc3-*.snssdk.com^$important
 @@||sf1-cdn-tos.douyinstatic.com^$important
 @@||open.douyin.com^$important
+@@||lf-developer-cdn.open-douyin.com^$important
+@@||sso.douyin.com^$important
+@@||passport.douyin.com^$important
+@@||lf-cdn-tos.bytescm.com^$important
+@@||lf-security.bytegoofy.com^$important
+@@||lf-c-flwb.bytetos.com^$important
+@@||lf3-beecdn.bytetos.com^$important
+@@||*cdn-tos*.bytegecko.com^$important
+@@||tnc3-*.zijieapi.com^$important
+@@||frontier100-normal.zijieapi.com^$important
 @@||*artist-file-sign.byteimg.com^
 @@||*heycan-jy-sign.byteimg.com^
 @@||*res-place.byteimg.com^
