@@ -96,6 +96,24 @@
 ||bytemastatic.com^$important
 ||bytevcloud.com^$important
 
+! 剪映（JianyingPro）必需域名与抖音授权登录白名单
+@@||gecko.zijieapi.com^$important
+@@||vcs.zijieapi.com^$important
+@@||mssdk.bytedance.com^$important
+@@||abtestvm.bytedance.com^$important
+@@||ipolyfill-origin.bytedance.com^$important
+@@||effect.snssdk.com^$important
+@@||rocket.snssdk.com^$important
+@@||is.snssdk.com^$important
+@@||tnc3-*.snssdk.com^$important
+@@||sf1-cdn-tos.douyinstatic.com^$important
+@@||open.douyin.com^$important
+@@||*artist-file-sign.byteimg.com^
+@@||*heycan-jy-sign.byteimg.com^
+@@||*res-place.byteimg.com^
+@@||*vimo.byteimg.com^
+@@||*seeyou-cn.byteimg.com^
+
 ! 快手系
 ||kuaishou.com^
 ||kuaishouapp.com^
