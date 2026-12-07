@@ -123,6 +123,7 @@
 @@||*res-place.byteimg.com^
 @@||*vimo.byteimg.com^
 @@||*seeyou-cn.byteimg.com^
+@@||*faceu.byteimg.com^
 
 ! 快手系
 ||kuaishou.com^
