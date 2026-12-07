@@ -148,6 +148,10 @@
 ||mpvideo.qpic.cn^$important
 
 ! 其他短视频 / 社交视频 / 浏览器资讯流视频
+||vzuu.com^
+||v.sogou.com^
+||v.360.cn^
+||v.360kuai.com^
 ||meipai.com^
 ||miaopai.com^
 ||yidianzixun.com^
